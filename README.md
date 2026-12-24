@@ -20,3 +20,7 @@
 在此目錄執行 `python3 -m http.server 8765 --directory dist`，開啟 http://localhost:8765/。
 
 `python3 make-preview.py` 重新產生 1200×630 分享圖和單檔版，使用 Pillow 與 macOS 黑體。網站本身無需安裝依賴。
+
+## 線上版
+
+https://maskywg.github.io/mrchildren-pocket/ （`gh-pages` 分支 = `dist/`，更新：`git subtree push --prefix dist origin gh-pages`）
