@@ -24,3 +24,6 @@ window.SONGS = [
 ['mik an'.replace(' ',''),'未完','みかん','Mikan','未完成','2015','熱血','','面對尚未完成的自己，仍保留突破限制與再次出發的衝動。'],
 ['birthday','Birthday','バースデー','Birthday','生日','2020','希望','','把生命中的陪伴與重新開始，視作值得珍惜的時刻。']
 ].map(([id,title,kana,roman,zh,year,mood,video,summary])=>({id,title,kana,roman,zh,year,mood,video,summary}));
+// Uta-Net（授權歌詞網站）的歌曲頁編號
+const LYRIC_PAGES={hanabi:70478,owari:10568,tomorrow:7680,innocent:7632,shirushi:47751,dakishimetai:2951,kurumi:18170,gift:69262,seesaw:8612,ashioto:173966,sign:19112,namonaki:8944,hero:16528,365:105563,esora:73972,youthful:14876,himawari:233184,kuchibue:12253,andilove:26531,sosei:15623,irodori:52376,fan:87822,mikan:187723,birthday:282273};
+window.SONGS.forEach(s=>s.lyrics='https://www.uta-net.com/song/'+LYRIC_PAGES[s.id]+'/');
