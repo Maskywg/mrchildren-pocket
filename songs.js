@@ -1,4 +1,7 @@
 window.SONGS = [
+['saturday','Saturday','サタデー','Saturday','星期六','2026','希望','wC7STC6KIMU','2026 年 2 月配信的新歌，收錄於專輯《産声》；同年巡演「Saturday in the park」也以它為名。'],
+['again','Again','アゲイン','Again','再一次','2026','前行','-euyxC1IY1A','2026 年 1 月發表，TBS 日曜劇場《リブート》主題歌，收錄於專輯《産声》。'],
+['ubugoe','産声','うぶごえ','Ubugoe','初啼','2026','希望','Yy94N8JUdEI','第 22 張原創專輯《産声》的同名曲，2026 年 3 月先行配信。'],
 ['hanabi','HANABI','はなび','Hanabi','煙火','2008','希望','EXxaBXKjl6Q','在失落與自我懷疑之中，重新感受相遇帶來的力量。'],
 ['owari','終わりなき旅','おわりなきたび','Owari naki tabi','無盡的旅程','1998','前行','QCiERL2m3Ss','把人生看作持續前進的旅程，面對未知仍選擇跨出一步。'],
 ['tomorrow','Tomorrow never knows','','Tomorrow never knows','明天無人知曉','1994','前行','Nxwt_s1lM04','在迷惘、青春與失去之間，尋找自己的方向。'],
@@ -25,5 +28,5 @@ window.SONGS = [
 ['birthday','Birthday','バースデー','Birthday','生日','2020','希望','','把生命中的陪伴與重新開始，視作值得珍惜的時刻。']
 ].map(([id,title,kana,roman,zh,year,mood,video,summary])=>({id,title,kana,roman,zh,year,mood,video,summary}));
 // Uta-Net（授權歌詞網站）的歌曲頁編號
-const LYRIC_PAGES={hanabi:70478,owari:10568,tomorrow:7680,innocent:7632,shirushi:47751,dakishimetai:2951,kurumi:18170,gift:69262,seesaw:8612,ashioto:173966,sign:19112,namonaki:8944,hero:16528,365:105563,esora:73972,youthful:14876,himawari:233184,kuchibue:12253,andilove:26531,sosei:15623,irodori:52376,fan:87822,mikan:187723,birthday:282273};
+const LYRIC_PAGES={hanabi:70478,owari:10568,tomorrow:7680,innocent:7632,shirushi:47751,dakishimetai:2951,kurumi:18170,gift:69262,seesaw:8612,ashioto:173966,sign:19112,namonaki:8944,hero:16528,365:105563,esora:73972,youthful:14876,himawari:233184,kuchibue:12253,andilove:26531,sosei:15623,irodori:52376,fan:87822,mikan:187723,birthday:282273,saturday:388593,again:386541,ubugoe:389026};
 window.SONGS.forEach(s=>s.lyrics='https://www.uta-net.com/song/'+LYRIC_PAGES[s.id]+'/');
