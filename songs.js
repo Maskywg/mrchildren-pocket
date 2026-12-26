@@ -5,7 +5,7 @@ window.SONGS = [
 ["fastener", "ファスナー", "ふぁすなー", "Fastener", "拉鍊", "2002", "情歌", "", "專輯《IT'S A WONDERFUL WORLD》收錄曲。"],
 ['kurumi','くるみ','くるみ','Kurumi','胡桃','2003','前行','3Um_xMmE8OA','回望走過的路與錯過的選擇，在不完美中繼續尋找明天。'],
 ['saturday','Saturday','サタデー','Saturday','星期六','2026','希望','wC7STC6KIMU','2026 年 2 月配信的新歌，收錄於專輯《産声》；同年巡演「Saturday in the park」也以它為名。'],
-['youthful','youthful days','','Youthful days','青春歲月','2001','熱血','','描繪熱戀的躍動與年輕時光裡鮮明的感受。'],
+['youthful','youthful days','','Youthful days','青春歲月','2001','熱血','l0n0hRasLw0','描繪熱戀的躍動與年輕時光裡鮮明的感受。'],
 ["usuba", "ウスバカゲロウ", "うすばかげろう", "Usubakagerou", "蟻蛉", "2026", "前行", "", "專輯《産声》（2026）收錄曲。"],
 ["glastonbury", "Glastonbury", "グラストンベリー", "Glastonbury", "格拉斯頓伯里", "2026", "熱血", "", "專輯《産声》（2026）收錄曲。"],
 ["roadmovie", "ロードムービー", "ろーどむーびー", "Road movie", "公路電影", "2000", "前行", "", "專輯《Q》收錄曲。"],
@@ -29,7 +29,7 @@ window.SONGS = [
 ].map(([id,title,kana,roman,zh,year,mood,video,summary])=>({id,title,kana,roman,zh,year,mood,video,summary}));
 window.SONGS.forEach((s,i)=>{s.no=i+1;s.encore=i>=21});
 // 非官方上傳的影片（按鈕會標明）
-const FAN_VIDEOS={"kingsnake":"vt-KpOkG2YY","fightclub":"zhVWd-9tgpM","fastener":"vnn7MeXvuqk","youthful":"XSiIyZukXOI","roadmovie":"-nU9CdJG6FI","heinetsu":"eEDk6LksRzc","shinkaron":"GMAeRyH67RM","happysong":"KfY7pjeVNnc","kuya":"Q8TbjSvS_3k","uminite":"IFtr-qbhRlU","hifu":"3_fH9YUECwA","illbe":"umFgSXzUghw","sosei":"rOFP-FEgOto","wonderful":"aPGiLHMeHeA","kioku":"u6I35rnHHEY","usuba":"LqEO6evPDcs"};
+const FAN_VIDEOS={"kingsnake":"vt-KpOkG2YY","fightclub":"zhVWd-9tgpM","fastener":"4inf6XY7KKY","glastonbury":"PJp76WUnR4Y","roadmovie":"-nU9CdJG6FI","heinetsu":"eEDk6LksRzc","shinkaron":"GMAeRyH67RM","happysong":"KfY7pjeVNnc","kuya":"Q8TbjSvS_3k","uminite":"IFtr-qbhRlU","hifu":"3_fH9YUECwA","illbe":"umFgSXzUghw","sosei":"rOFP-FEgOto","wonderful":"aPGiLHMeHeA","kioku":"u6I35rnHHEY","usuba":"LqEO6evPDcs"};
 window.SONGS.forEach(s=>{if(FAN_VIDEOS[s.id])s.fanVideo=FAN_VIDEOS[s.id]});
 // Uta-Net（授權歌詞網站）的歌曲頁編號
 const LYRIC_PAGES={"kingsnake":390125,"fightclub":187722,"fastener":15627,"kurumi":18170,"saturday":388593,"youthful":14876,"usuba":390124,"glastonbury":390123,"roadmovie":13285,"heinetsu":390121,"kindan":390122,"shinkaron":187715,"happysong":138838,"kuya":390120,"stupidhero":390119,"uminite":256454,"hifu":256448,"illbe":11912,"again":386541,"sosei":15623,"ubugoe":389026,"wonderful":15632,"ashioto":173966,"kazoku":390116,"kioku":353959,"tomorrow":7680};
