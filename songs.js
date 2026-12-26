@@ -29,7 +29,8 @@ window.SONGS = [
 ].map(([id,title,kana,roman,zh,year,mood,video,summary])=>({id,title,kana,roman,zh,year,mood,video,summary}));
 window.SONGS.forEach((s,i)=>{s.no=i+1;s.encore=i>=21});
 // 非官方上傳的影片（按鈕會標明）
-window.SONGS.find(s=>s.id==='usuba').fanVideo='LqEO6evPDcs';
+const FAN_VIDEOS={"kingsnake":"vt-KpOkG2YY","fightclub":"zhVWd-9tgpM","fastener":"vnn7MeXvuqk","youthful":"XSiIyZukXOI","roadmovie":"-nU9CdJG6FI","heinetsu":"eEDk6LksRzc","shinkaron":"GMAeRyH67RM","happysong":"KfY7pjeVNnc","kuya":"Q8TbjSvS_3k","uminite":"IFtr-qbhRlU","hifu":"3_fH9YUECwA","illbe":"umFgSXzUghw","sosei":"rOFP-FEgOto","wonderful":"aPGiLHMeHeA","kioku":"u6I35rnHHEY","usuba":"LqEO6evPDcs"};
+window.SONGS.forEach(s=>{if(FAN_VIDEOS[s.id])s.fanVideo=FAN_VIDEOS[s.id]});
 // Uta-Net（授權歌詞網站）的歌曲頁編號
 const LYRIC_PAGES={"kingsnake":390125,"fightclub":187722,"fastener":15627,"kurumi":18170,"saturday":388593,"youthful":14876,"usuba":390124,"glastonbury":390123,"roadmovie":13285,"heinetsu":390121,"kindan":390122,"shinkaron":187715,"happysong":138838,"kuya":390120,"stupidhero":390119,"uminite":256454,"hifu":256448,"illbe":11912,"again":386541,"sosei":15623,"ubugoe":389026,"wonderful":15632,"ashioto":173966,"kazoku":390116,"kioku":353959,"tomorrow":7680};
 window.SONGS.forEach(s=>s.lyrics='https://www.uta-net.com/song/'+LYRIC_PAGES[s.id]+'/');
