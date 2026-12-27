@@ -24,3 +24,7 @@
 ## 線上版
 
 https://maskywg.github.io/mrchildren-pocket/ （`gh-pages` 分支 = `dist/`，更新：`git subtree push --prefix dist origin gh-pages`）
+
+## 樂團歷史副頁
+
+`dist/history.html`（分享圖 `dist/assets/history-share.png`），主頁右上方「樂團故事」連結。
