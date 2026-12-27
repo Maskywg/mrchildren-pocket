@@ -34,6 +34,9 @@ window.SONGS.forEach(s=>{if(FAN_VIDEOS[s.id])s.fanVideo=FAN_VIDEOS[s.id]});
 // 翻唱版本（非原唱，按鈕會標明）
 const COVER_VIDEOS={kindan:'adMDUfL4HLY',stupidhero:'NziXu6wU4SU',kazoku:'0iIML8zOZEk'};
 window.SONGS.forEach(s=>{if(COVER_VIDEOS[s.id])s.coverVideo=COVER_VIDEOS[s.id]});
+// 歌單上的 🤍 記號與台灣場加唱
+const MARKED=[1,4,5,6,19,23,25,26];
+window.SONGS.forEach(s=>{s.marked=MARKED.includes(s.no);s.extra=s.id==='kioku'});
 // Uta-Net（授權歌詞網站）的歌曲頁編號
 const LYRIC_PAGES={"kingsnake":390125,"fightclub":187722,"fastener":15627,"kurumi":18170,"saturday":388593,"youthful":14876,"usuba":390124,"glastonbury":390123,"roadmovie":13285,"heinetsu":390121,"kindan":390122,"shinkaron":187715,"happysong":138838,"kuya":390120,"stupidhero":390119,"uminite":256454,"hifu":256448,"illbe":11912,"again":386541,"sosei":15623,"ubugoe":389026,"wonderful":15632,"ashioto":173966,"kazoku":390116,"kioku":353959,"tomorrow":7680};
 window.SONGS.forEach(s=>s.lyrics='https://www.uta-net.com/song/'+LYRIC_PAGES[s.id]+'/');
